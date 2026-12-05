@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Garima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Nunito+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <!-- 1. Opening Screen – Gift Wrap -->
+  <section id="gift-screen" class="gift-screen" aria-label="Birthday Gift">
+    <div class="gift-ambient" aria-hidden="true">
+      <span class="ambient-dot dot-1"></span>
+      <span class="ambient-dot dot-2"></span>
+      <span class="ambient-dot dot-3"></span>
+    </div>
+
+    <div class="gift-stage">
+      <button
+        id="gift-trigger"
+        class="gift-box"
+        type="button"
+        aria-label="Tap to open your gift"
+      >
+        <div class="gift-shadow" aria-hidden="true"></div>
+
+        <!-- Lid + Bow -->
+        <div class="gift-lid" aria-hidden="true">
+          <div class="gift-bow">
+            <span class="bow-loop bow-left"></span>
+            <span class="bow-loop bow-right"></span>
+            <span class="bow-tail tail-left"></span>
+            <span class="bow-tail tail-right"></span>
+            <span class="bow-knot"></span>
+          </div>
+          <div class="lid-cap">
+            <span class="lid-ribbon"></span>
+          </div>
+        </div>
+
+        <!-- Box Base -->
+        <div class="gift-body" aria-hidden="true">
+          <span class="body-ribbon-v"></span>
+          <span class="body-ribbon-h"></span>
+          <div class="gift-inner-glow"></div>
+        </div>
+      </button>
+
+      <p class="gift-prompt" id="gift-prompt">Tap to open</p>
+    </div>
+  </section>
+
+  <!-- 2. Main Scrollable Website -->
+  <main id="main-site" class="main-site" hidden>
+    <!-- A. Hero / Wishing Section -->
+    <section class="section hero-section" aria-label="Birthday Wish">
+      <div class="hero-content reveal">
+        <p class="hero-eyebrow">A little something for</p>
+        <h1 class="hero-name">Garima</h1>
+
+        <div class="heart-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-heart">♡</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="hero-wish">
+          <p class="wish-title">Happy Birthday</p>
+          <p class="wish-body">May your day be as soft and lovely as you are.</p>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- B. Empty Images / Gallery Section -->
+    <section class="section memories-section" aria-label="Memories">
+      <div class="section-header reveal">
+        <h2 class="section-title">Memories</h2>
+        <p class="section-subtitle">just a few moments…</p>
+      </div>
+
+      <div class="carousel-wrapper reveal">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Cards populated cleanly via script for seamless auto-slide -->
+        </div>
+      </div>
+
+      <p class="memories-caption reveal">as i don't have any lol</p>
+    </section>
+
+    <!-- C. Letter Section -->
+    <section class="section letter-section" aria-label="A Letter">
+      <div class="section-header reveal">
+        <h2 class="section-title">A Letter</h2>
+      </div>
+
+      <div class="scroll-container reveal" id="scroll-container">
+        <!-- Closed / Unrolling Heritage Scroll -->
+        <div
+          id="heritage-scroll"
+          class="heritage-scroll is-closed"
+          role="button"
+          tabindex="0"
+          aria-expanded="false"
+          aria-label="Tap to open letter"
+        >
+          <!-- Top Wooden / Aged Rod -->
+          <div class="scroll-rod scroll-rod-top" aria-hidden="true">
+            <span class="rod-cap rod-cap-left"></span>
+            <span class="rod-shaft"></span>
+            <span class="rod-cap rod-cap-right"></span>
+          </div>
+
+          <!-- Closed Roll Center Wrap -->
+          <div class="scroll-closed-body" id="scroll-closed-body">
+            <div class="scroll-seal" aria-hidden="true">
+              <span class="seal-ribbon"></span>
+              <span class="seal-wax">♡</span>
+            </div>
+            <p class="scroll-tap-label">tap to open</p>
+          </div>
+
+          <!-- Unrolled Heritage Parchment -->
+          <div class="scroll-paper" id="scroll-paper" aria-hidden="true">
+            <div class="paper-wave-layer">
+              <article class="letter-content">
+                <p class="letter-salutation">Dear Garima,</p>
+                <p class="letter-paragraph letter-placeholder">
+                  Happiest Birthday Garima, may your dreams comes true, got 1000's of internship offers and crores lpa packags.I hope this year brings you quiet happiness and soft days. You deserve every good thing that finds you.
+ I don’t know if you’ll ever read this properly, or if this little site will just make you laugh.
+                </p>
+                <p class="letter-paragraph letter-placeholder">
+Yk almost every day i go from the front of that class vib 418 and saw that 3rd bench on left corner where u were sitting, gives me that flashback still make me smile and also get me nervous like that day, Yk that day I just ran away after saying what I feel but yk I want to say something on basis of that day. Thank yarr instead of making any chaos or disrespecting me u just understand and handle that condition so nicely, yk I m an introvert but still ur presence give me that comfort to express my feelings although your eyes gave me my answer and  it's ok we will be good friends, whenever u need help I will be there for u just text me, and I m glad we are still in connection and hope in future we will. Thanks for everything for hearing every bullshit talk i done and still holding that conversation, that's the thing I love about you, your nature. yk i still remember that day 14 feb when we talk for the first time, my friends know those emotions of mine afterwards. Huhh enough for today, kahani tho bhot badi hai pura din chla jayega kabhi man ho sunn ne ka tho batana, my friends (3 only) say i live those moments again when I tell them the story. Thank you for everything and tollerating my professional english skill 😂 and once again Happy Birthday, enjoy your day..
+                </p>
+                <p class="letter-signoff">
+                  With warmth,<br />
+                  <span class="letter-signature">Khushii</span>
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Bottom Wooden / Aged Rod -->
+          <div class="scroll-rod scroll-rod-bottom" aria-hidden="true">
+            <span class="rod-cap rod-cap-left"></span>
+            <span class="rod-shaft"></span>
+            <span class="rod-cap rod-cap-right"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Footer -->
+    <footer class="site-footer">
+      <p>Made with ❤️ by Khushii to Khushii</p>
+    </footer>
+  </main>
+
+  <!-- 3. Secret Page -->
+  <section
+    id="secret-page"
+    class="secret-page"
+    aria-label="Secret Page"
+    hidden
+  >
+    <div class="secret-topbar">
+      <button id="secret-back-btn" class="secret-back-btn" type="button">
+        ← back
+      </button>
+    </div>
+
+    <div class="secret-center">
+      <!-- Password Gate -->
+      <div id="secret-lock" class="secret-card secret-lock">
+        <p class="secret-lock-label">This corner is locked</p>
+        <form id="secret-form" class="secret-form" novalidate>
+          <label class="sr-only" for="secret-password">Password</label>
+          <input
+            id="secret-password"
+            class="secret-input"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="Enter password"
+            aria-describedby="secret-error"
+          />
+          <button class="secret-submit-btn" type="submit">Open</button>
+        </form>
+        <p id="secret-error" class="secret-error" role="status" aria-live="polite"></p>
+      </div>
+
+      <!-- Unlocked Secret Content -->
+      <div id="secret-content" class="secret-card secret-content" hidden>
+        <div id="secret-question-stage" class="secret-question-stage">
+          <p class="secret-lines">
+            That day I got nervous<br />
+            and forgot to ask…
+          </p>
+          <p class="secret-question">Will you…?</p>
+
+          <div class="secret-actions" id="secret-actions">
+            <button id="yes-btn" class="choice-btn yes-btn" type="button">
+              Yes
+            </button>
+            <button id="no-btn" class="choice-btn no-btn" type="button">
+              No
+            </button>
+          </div>
+        </div>
+
+        <div id="secret-accepted" class="secret-accepted" hidden>
+          <p class="accepted-heart" aria-hidden="true">♡</p>
+          <p class="accepted-text">I'm really glad I finally asked.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="secret-note">
+      There is nothing in backend so the answer stays to u only.
+    </p>
+  </section>
+
+  <!-- EmailJS Browser SDK (used silently in the background; site still works if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
